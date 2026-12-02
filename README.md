@@ -48,4 +48,5 @@ Raw datasets are often incomplete and inconsistent. This project cleans the Tita
 
 ## Author
 **Jayalakshmi K**
-Aspiring Data Analyst | Python | Data Cleaning & Visualization
+Aspiring Data Analyst | Python | Data Cleaning & Visualization | Machine Learning
+
